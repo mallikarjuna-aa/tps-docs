@@ -2,3 +2,8 @@
 
 # NXOP Agent Suite working data
 .nxop/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
