@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "version": 1,
+    "lastBuilt": "",
+    "repos": [
+      "tps-docs"
+    ],
+    "nodeCount": 4,
+    "edgeCount": 3,
+    "repoBreakdown": [
+      {
+        "repo": "tps-docs",
+        "docCount": 2,
+        "nodeCount": 4,
+        "edgeCount": 3
+      }
+    ],
+    "documents": []
+  },
+  "nodes": [
+    {
+      "id": "service:tps-docs",
+      "type": "service",
+      "name": "tps-docs",
+      "description": "Repository root.",
+      "properties": {},
+      "sources": [
+        "tps-docs"
+      ]
+    },
+    {
+      "id": "document:tps-docs/README.md",
+      "type": "document",
+      "name": "README.md",
+      "description": "",
+      "properties": {
+        "path": "README.md"
+      },
+      "sources": [
+        "tps-docs/README.md"
+      ]
+    },
+    {
+      "id": "service:tps-docs/tests\\test_tps_implementation_details.py",
+      "type": "service",
+      "name": "test_tps_implementation_details.py",
+      "description": "",
+      "properties": {
+        "path": "tests\\test_tps_implementation_details.py"
+      },
+      "sources": [
+        "tps-docs/tests\\test_tps_implementation_details.py"
+      ]
+    },
+    {
+      "id": "document:tps-docs/TPS-Implementation-Details.md",
+      "type": "document",
+      "name": "TPS-Implementation-Details.md",
+      "description": "",
+      "properties": {
+        "path": "TPS-Implementation-Details.md"
+      },
+      "sources": [
+        "tps-docs/TPS-Implementation-Details.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "document:tps-docs/README.md->PART_OF->service:tps-docs",
+      "source": "document:tps-docs/README.md",
+      "target": "service:tps-docs",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "tps-docs/README.md"
+      ]
+    },
+    {
+      "id": "service:tps-docs/tests\\test_tps_implementation_details.py->PART_OF->service:tps-docs",
+      "source": "service:tps-docs/tests\\test_tps_implementation_details.py",
+      "target": "service:tps-docs",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "tps-docs/tests\\test_tps_implementation_details.py"
+      ]
+    },
+    {
+      "id": "document:tps-docs/TPS-Implementation-Details.md->PART_OF->service:tps-docs",
+      "source": "document:tps-docs/TPS-Implementation-Details.md",
+      "target": "service:tps-docs",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "tps-docs/TPS-Implementation-Details.md"
+      ]
+    }
+  ]
+}
